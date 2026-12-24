@@ -134,15 +134,6 @@ python -m src.pokreni --klase 5                                             # 5 
 
 **Aplikacija.** `app/aplikacija.ipynb` predlaže dijagnozu za učitanu dermatoskopsku sliku, prikazuje Grad-CAM mapu i upozorava kada model nije gledao leziju. Koristi modele od 64 px koje sačuva notebook 03. Istrenirani modeli nisu u repozitoriju zbog veličine.
 
-## Ograničenja i budući rad
-
-- LIME i SHAP analiza rađene su na po jednom modelu za svaku kombinaciju (seed 0). To su **različito istrenirani modeli**, pa njihove rezultate ne treba porediti broj po broj.
-- LIME je primijenjen na 20 ciljano odabranih slika, od kojih su polovina melanomi.
-- Maske lezija su automatske (Otsu prag). Pri ručnom pregledu 20 slika maska je bila dobra na 10.
-- Sljedeći koraci: stručno označene maske, veći nasumični uzorak za LIME, druge arhitekture i rezolucija 224 px.
-
-> Projekat je studentski rad i **nije medicinski alat**.
-
 ## Literatura
 
 1. P. Tschandl, C. Rosendahl, H. Kittler, „The HAM10000 dataset“, *Scientific Data* 5, 180161, 2018.
