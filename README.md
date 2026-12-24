@@ -152,4 +152,4 @@ python -m src.pokreni --klase 5                                             # 5 
 5. R. R. Selvaraju i sar., „Grad-CAM“, ICCV, 2017.
 6. S. M. Lundberg, S.-I. Lee, „A Unified Approach to Interpreting Model Predictions“, NeurIPS, 2017.
 
-Slike u notebookovima i na grafikonima potiču iz skupa DermaMNIST / HAM10000 (licenca [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)).
+Slike u notebookovima i na grafikonima potiču iz skupa DermaMNIST / HAM10000.
