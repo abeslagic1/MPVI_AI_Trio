@@ -1,0 +1,21 @@
+# Podaci i modeli se ne čuvaju u repozitoriju (preveliki su)
+data/
+rezultati*/
+MPVI_rezultati*/
+*.pt
+*.pth
+*.npz
+
+# Python i Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Sistem i editori
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
